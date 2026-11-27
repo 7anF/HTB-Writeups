@@ -1,6 +1,8 @@
 # Checkpoint - HTB Walkthrough
 > **Machine:** Checkpoint **Difficulty:** Medium **OS:** Windows Server 2025 **Domain:** `checkpoint.htb` **Initial Credentials:** `alex.turner : Checkpoint2024!`
 
+![Checkpoint overview](images/checkpoint/overview.png)
+
 ---
 
 ## Attack Path
