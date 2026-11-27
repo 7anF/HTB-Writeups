@@ -7,11 +7,18 @@
 
 ---
 
-## 📋 Writeups
+## 🪟 Windows
 
-| Machine | OS | Difficulty | Category | Writeup |
-|---|---|---|---|---|
-| Authority | Windows | Medium | Active Directory / ADCS | [Read](./Windows/Authority.md) |
-| Certified | Windows | Medium | Active Directory / ADCS | [Read](./Windows/Certified.md) |
+| Machine | Difficulty | Category | Writeup |
+|---|---|---|---|
+| Checkpoint | Medium | Active Directory / dMSA · BadSuccessor (CVE-2025-53779) | [Read](./Windows/Checkpoint.md) |
+| EscapeTwo | Easy | Active Directory / ADCS (ESC1–ESC4) | [Read](./Windows/EscapeTwo.md) |
+
+## 🐧 Linux
+
+| Machine | Difficulty | Category | Writeup |
+|---|---|---|---|
+| Paperwork | Easy | Web / Command Injection · PJL · SCM_RIGHTS FD leak | [Read](./Linux/Paperwork.md) |
+| Pandora | Easy | SNMP · SQLi · SUID PATH hijack | [Read](./Linux/Pandora.md) |
 
 ---
