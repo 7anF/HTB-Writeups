@@ -12,6 +12,7 @@
 | Machine | Difficulty | Category | Writeup |
 |---|---|---|---|
 | Checkpoint | Medium | Active Directory / dMSA · BadSuccessor (CVE-2025-53779) | [Read](./Windows/Checkpoint.md) |
+| Cicada | Easy | Active Directory / SMB enum · password spray · SeBackupPrivilege | [Read](./Windows/Cicada.md) |
 | EscapeTwo | Easy | Active Directory / ADCS (ESC1–ESC4) | [Read](./Windows/EscapeTwo.md) |
 
 ## 🐧 Linux
