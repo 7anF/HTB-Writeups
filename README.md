@@ -15,6 +15,7 @@
 | Cicada | Easy | Active Directory / SMB enum · password spray · SeBackupPrivilege | [Read](./Windows/Cicada.md) |
 | EscapeTwo | Easy | Active Directory / ADCS (ESC1–ESC4) | [Read](./Windows/EscapeTwo.md) |
 | Scrambled | Medium | Active Directory / Kerberos-only · Kerberoast · Silver Ticket · .NET deserialization | [Read](./Windows/Scrambled.md) |
+| StreamIO | Medium | Web / MSSQL injection · LFI → RCE · Firefox creds · CORE STAFF ACL → LAPS | [Read](./Windows/StreamIO.md) |
 
 ## 🐧 Linux
 
